@@ -1,0 +1,33 @@
+footer{
+        font-size: .85em;
+        color: #666;
+        background-color: #fff; 
+    span{
+        color:#3c1053 ;
+        font-size: 3rem;
+        font-weight: 600;
+    }
+    p{
+        color: #3c1053;
+    }
+    a{
+        text-decoration: none;
+    }
+    a:hover{
+        text-decoration: underline;
+    }
+    i{
+            color: #3c1053;
+            font-size: 1.25rem;
+    }
+    i:hover{
+        color: #00833e;
+    }
+    h3{
+    color: #595a5b;
+    font-size: .875rem;
+    letter-spacing: 1.125px;
+    text-transform: uppercase;
+    margin-bottom: 2em;
+    }
+}

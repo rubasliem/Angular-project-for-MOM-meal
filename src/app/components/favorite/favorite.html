@@ -1,0 +1,40 @@
+<section>
+<div class="header_section container-fluid py-3 d-flex justify-content-center w-100">
+   <!-- <img src="./favorite-vector-icon.jpg" width="40px" height="60px"> --> 
+   <h1 class="mx-5">Your Favorite Section</h1>
+   <img src="./download.svg" width="300px">
+   <!-- <img src="./4340223.png" width="40px" height="60px"> -->
+   </div> 
+</section>
+
+<!-- ---------------------------------------------------------------------- -->
+<section>
+  <div class="favorite_list container-fluid my-5 text-center">
+
+  <div class="container row gap-5 fw-lighter my-5 mx-auto">
+
+  <h5 class="fw-bold" *ngIf="favorites.length===0">No Favorite Meals  -__-</h5>
+
+   <div class="meals_card" *ngFor="let meal of favorites" style="width: 24rem;">
+   <img [src]="meal.strMealThumb" class="card-img-top mt-5" [alt]="meal.strMeal">
+    <h3 class="my-4">{{meal.strMeal}}</h3>
+    <button class="border-0 w-100 fw-bold text-success h-5" (click)="removeFavorite(meal.idMeal)">Remove From Favorites</button>
+    <!-- <button [routerLink]="['/details', meal.idMeal]">Details</button>
+   </div> -->
+   </div>
+
+  </div>
+
+  <button class="back_btn btn btn-success h-25 w-5 text-uppercase my-5" (click)="goBack()">  <<<   Back  </button>
+
+</div>
+</section>
+
+<!-- ---------------------------------------------------------------------- -->
+
+
+   <div class="my-0 ">
+   <img *ngFor="let i of [].constructor(18)" src="./download (1).png" width="84px" height="50px">
+  </div>
+
+  

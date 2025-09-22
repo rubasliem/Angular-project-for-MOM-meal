@@ -1,0 +1,35 @@
+.login_section{
+    text-align: center;
+    margin-top:50px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 1000px;
+    height:max-content;
+    border-radius: 10px;
+    h1{
+       color: #3c1053;
+       font-weight: 700;
+       margin: 5rem;
+       line-height: 1.2;
+    }
+
+form {
+     display: flex;
+     flex-direction: column; /*  يجعل العناصر رأسية */
+     align-items: center;     /*  لتوسيط العناصر داخل النموذج */
+  
+    input {
+            display: block;
+            padding-left:20px;
+            margin-top: 30px;
+            border:0.1px solid #3c1053;
+            border-radius: 35px;
+            height: 60px;
+            width: 50%;
+
+    }
+
+    }
+
+}
+

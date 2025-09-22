@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_483" data-name="Rectangle 483" width="32" height="28.377" fill="#fc4c02"/>
+    </clipPath>
+  </defs>
+  <g id="icon-vegitarian" transform="translate(16678 5718)">
+    <circle id="Ellipse_93" data-name="Ellipse 93" cx="32" cy="32" r="32" transform="translate(-16678 -5718)" fill="#fff"/>
+    <g id="icon-vegitarian-2" data-name="icon-vegitarian" transform="translate(-16662 -5700.188)">
+      <g id="Group_2900" data-name="Group 2900" clip-path="url(#clip-path)">
+        <path id="Path_17186" data-name="Path 17186" d="M20.7,48.08a3.142,3.142,0,0,0-2.05-.758C15.363,47.816-1.981,68,.188,70.226s22.961-14.538,23.783-17.7a3.192,3.192,0,0,0-.861-2.031A17.2,17.2,0,0,0,20.7,48.08" transform="translate(-0.001 -42.052)" fill="#fc4c02"/>
+        <path id="Path_17187" data-name="Path 17187" d="M209.05,33.1a6.689,6.689,0,0,0-3.8,3.156,6.633,6.633,0,0,0,4.884.653c2.4-.691,4.31-3.44,4.31-3.44a10.391,10.391,0,0,0-5.391-.37" transform="translate(-182.442 -29.216)" fill="#fc4c02"/>
+        <path id="Path_17188" data-name="Path 17188" d="M191.064,6.566a4.533,4.533,0,0,0,1.43-3.049A6.68,6.68,0,0,0,191.138,0a7.1,7.1,0,0,0-1.35,3.438,4.572,4.572,0,0,0,1.275,3.128" transform="translate(-168.7)" fill="#fc4c02"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<div class="details container ">
+
+  <div *ngIf="meal" class="container py-5 gap-5">
+  <h2 class="container mx-5">{{ meal.strMeal }}</h2>
+  <div class="container mx-5 my-5 d-flex gap-5 p-5">
+  <img [src]="meal.strMealThumb" class="img-fluid mb-3" alt="{{ meal.strMeal }}"  width="400">
+  <div class="container mx-5 my-5">
+  <h5><strong class="text-bold text-warning fw-bold">Category:</strong> {{ meal.strCategory }}</h5>
+  <h5><strong class="text-bold text-warning fw-bold">Area:</strong> {{ meal.strArea }}</h5>
+  <p><strong class="text-bold text-warning fw-bold">Instructions:</strong> {{ meal.strInstructions }}</p>
+  </div>
+  </div >
+    <iframe class="container "
+    [src]="safeYoutubeUrl"
+    allowfullscreen
+    allow="autoplay"
+    height="650"></iframe>
+
+</div>
+
+<div *ngIf="!meal" class="alert alert-warning mt-5">
+  No Details Found ...
+</div>
+
+<button class="back_btn btn btn-success h-25 w-5 text-uppercase my-5" routerLinkActive="active text-success fw-bold" (click)="goBack()"> <<<  Back </button>
+
+</div>
+
+<div class="container justify-content-center">
+<img src="./bg-pattern-plum.svg">
+</div>

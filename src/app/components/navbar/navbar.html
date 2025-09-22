@@ -1,0 +1,41 @@
+<nav class="navbar navbar-expand-lg">
+  <div class="container-fluid mx-5">
+    <img class="mx-3 my-2" src="./logo.svg" alt="logo" width="80" height="80">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/home" routerLinkActive="active text-light">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/medicine" routerLinkActive="active text-light">Food As Medicine</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/programs" routerLinkActive="active text-light" *ngIf="isLoggedIn">Our Food & Programs</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/favorite" routerLinkActive="active text-light">Favorite</a>
+        </li>
+      </ul>
+        
+      <form class="d-flex mx-5">
+
+        @if(authService.isLoggedIn()){
+        <div>
+          <button class="btn mx-2 btn-success text-uppercase" type="submit"(click)="logout()" routerLinkActive="active text-black">Log Out</button>
+        </div>
+      }
+      @else {
+        <div>
+        <a class="text-white mx-4" routerLink="/login"><i class="bi bi-search mx-2" routerLinkActive="active text-success"></i>log In</a>
+        <button class="btn mx-2 btn-success text-uppercase text-light" type="submit" routerLink="/signup" routerLinkActive="active text-black">Sign Up</button>
+
+        </div>
+        }
+
+      </form>
+      </div>
+  </div>
+</nav>

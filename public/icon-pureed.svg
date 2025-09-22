@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_117" data-name="Rectangle 117" width="32" height="24.15" fill="#fc4c02"/>
+    </clipPath>
+  </defs>
+  <g id="icon-pureed" transform="translate(16678 5718)">
+    <circle id="Ellipse_93" data-name="Ellipse 93" cx="32" cy="32" r="32" transform="translate(-16678 -5718)" fill="#fff"/>
+    <g id="icon-pureed-2" data-name="icon-pureed" transform="translate(-16636 -5591)">
+      <g id="Group_150" data-name="Group 150" transform="translate(-26 -107)" clip-path="url(#clip-path)">
+        <path id="Path_5778" data-name="Path 5778" d="M32,60.356H0A16,16,0,0,0,10.762,75.474V77.8H21.238V75.474A16,16,0,0,0,32,60.356" transform="translate(0 -53.65)" fill="#fc4c02"/>
+        <path id="Path_5779" data-name="Path 5779" d="M56.346,0a6.375,6.375,0,0,0-4.183,1.416H36.471v1.6H52.192s.005.008.008.01c1.776,1.142,2.453,1.438,4.146,1.4,2.22-.045,4.02-.991,4.02-2.214S58.566,0,56.346,0" transform="translate(-32.419)" fill="#fc4c02"/>
+      </g>
+    </g>
+  </g>
+</svg>

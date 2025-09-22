@@ -1,0 +1,79 @@
+<div class="signup_section container text-center my-5 pt-5 shadow p-3 my-5 bg-body rounded d-block">
+
+    <h1 class="mx-5 my-3">Register with Mom's Meals</h1>
+
+
+<form [formGroup]="signupForm" (ngSubmit)="signup()">
+
+  <input type="name" placeholder="Name" formControlName="name" >
+
+    @if (signupForm.get('email')?.invalid  && signupForm.touched) {
+    <div class="text-danger mt-2">
+      @if (signupForm.get('email')?.errors?.['required']) {
+        <h5>Name is required</h5>
+      }
+      @if (signupForm.get('email')?.errors?.['minlength']) {
+        <h5>Name must be at least 4 characters long</h5>
+      }
+    </div>
+  }
+
+  <input type="email" placeholder="Email Address" formControlName="email">
+
+    @if (signupForm.get('email')?.invalid  && signupForm.touched) {
+    <div class="text-danger mt-2">
+      @if (signupForm.get('email')?.errors?.['required']) {
+        <h5>Email is required</h5>
+      }
+      @if (signupForm.get('email')?.errors?.['email']) {
+        <h5>Invalid email format</h5>
+      }
+    </div>
+  }
+
+  <input type="number" placeholder="Mobile" formControlName="mobile">
+
+      @if (signupForm.get('mobile')?.invalid  && signupForm.touched) {
+    <div class="text-danger mt-2">
+      @if (signupForm.get('mobile')?.errors?.['required']) {
+        <h5>Mobile is required</h5>
+      }
+      @if (signupForm.get('mobile')?.errors?.['pattern']) {
+        <h5>Invalid Mobile format</h5>
+      }
+    </div>
+  }
+
+  <input type="password" placeholder="Password" formControlName="password">
+
+      @if (signupForm.get('password')?.invalid && signupForm.touched) {
+    <div class="text-danger mt-2">
+      @if (signupForm.get('password')?.errors?.['required']) {
+        <h5>Password is required</h5>
+      }
+      @if (signupForm.get('password')?.errors?.['minlength']) {
+        <h5>Password must be at least 6 characters long</h5>
+      }
+    </div>
+  }
+
+  <input type="password" placeholder="Confirmed Password" formControlName="confPassword">
+
+@if (signupForm.get('confPassword')?.touched) {
+  <div class="text-danger mt-2">
+    @if (signupForm.get('confPassword')?.errors?.['required']) {
+      <h5>Confirm Password is required</h5>
+    }
+    @if (signupForm.errors?.['passwordMismatch']) {
+      <h5>Passwords do not match</h5>
+    }
+  </div>
+}
+
+
+
+<button class="btn my-5 btn-success w-25 text-uppercase" type="submit" [disabled]="signupForm.invalid"
+>Sign Up</button>
+
+</form>
+</div>

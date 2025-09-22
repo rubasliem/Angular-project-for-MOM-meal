@@ -1,0 +1,149 @@
+/* html, body {
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  outline: 1px solid red;
+} */ 
+
+
+
+  
+  .fullscreen-video-wrapper {
+    position: relative;
+    width: 100%;
+    height: 87vh; /* التحكم في الارتفاع */
+    overflow: hidden;
+  }
+  .video-overlay-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    /* text-shadow: 0 0 10px rgba(0,0,0,0.7); */
+    
+  }
+
+/*------------------------------------------------------ */
+
+ .Medically_text_section{
+  margin: auto;
+  margin-top: 150px; /* فقط عمودي، والوسط أفقياً */
+  margin-bottom: 150px;
+  max-width: 100%;
+    h2{
+    margin-top: 70px;
+    margin-right:100px;
+    font-weight: 900;
+    color: #3c1053;
+    }
+    p{
+      color: #595a5b;
+      font-weight: 300;
+    }
+}
+  
+
+/*------------------------------------------------------ */
+  
+.card{
+  color: #3c1053;
+  text-align: left;
+  h3{
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  h3:hover{
+    text-decoration: underline;
+  }
+}
+
+/*------------------------------------------------------ */
+
+.meals_section{
+  img{
+    width: 488px;
+    height: 400px;
+  }
+  .icon{
+    overflow-clip-margin: content-box;
+    position: absolute;
+    left: 30px;
+    top: 30px;
+    img{
+       width: 60px;
+       height: 60px;
+
+    }
+}
+     .carousel-control{
+      span{
+        background-color: #FC4C02;
+        width: 65px;
+        height: 65px;
+        border-radius: 50%;
+      }
+      span:hover{
+        background-color: #FC4C02;
+        color: white;
+      }
+}
+  }
+
+/*------------------------------------------------------ */
+
+.improving_life{
+  overflow-x: hidden;
+  margin-top: 100px;
+  margin-bottom: 100px;
+  background-color: #923A7F;
+  padding-bottom: 5%;
+  padding-top: 5%;
+  text-align: left;
+  h2{
+    font-weight: 600;
+    color: white;
+    margin-right: 70px;
+  }
+  p{
+    margin-left: 70px;
+    color: white;
+  }
+
+}
+
+/*------------------------------------------------------ */
+
+.full_scoop{
+  margin-top: 120px;
+  margin-bottom: 100px;
+  justify-items: center;
+  img{
+    width: 400px;
+    height: 250px;
+  }
+
+  .full_scoop_btn{
+    button{
+      text-transform: uppercase;
+      border-radius: 100px;
+      background-color: lightgrey;
+      color: #3c1053;
+      padding:5px;
+      padding-left: 8px;
+      padding-right: 8px;
+      margin: 4px;
+      background-color: #dec4d980;
+      font-weight: 300;
+      border: 0.5px solid #3c1053;
+      font-weight: bold;
+    }
+
+  }
+
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_481" data-name="Rectangle 481" width="32" height="28.133" fill="#fc4c02"/>
+    </clipPath>
+  </defs>
+  <g id="icon-heart-friendly" transform="translate(16678 5718)">
+    <circle id="Ellipse_93" data-name="Ellipse 93" cx="32" cy="32" r="32" transform="translate(-16678 -5718)" fill="#fff"/>
+    <g id="icon-heart-friendly-2" data-name="icon-heart-friendly" transform="translate(-16662 -5700)">
+      <g id="Group_2897" data-name="Group 2897" clip-path="url(#clip-path)">
+        <path id="Path_17184" data-name="Path 17184" d="M16,28.133S2.5,16.22.538,11.434A7.83,7.83,0,0,1,0,8.1,8.1,8.1,0,0,1,16,6.318h0A8.1,8.1,0,0,1,32,8.1a7.828,7.828,0,0,1-.538,3.334C29.5,16.22,16,28.133,16,28.133Z" fill="#fc4c02"/>
+      </g>
+    </g>
+  </g>
+</svg>

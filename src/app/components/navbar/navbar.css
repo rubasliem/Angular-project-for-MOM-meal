@@ -1,0 +1,13 @@
+nav{
+   background-color:  #923A7F;
+   color: #3c1053;
+   font-size: 1.125rem;
+   font-family:"Liberation Mono", "Courier New", monospace ,"museo-sans-rounded";
+
+   form{
+    a:hover{
+        color: #3c1053;
+    }
+   }
+}
+
